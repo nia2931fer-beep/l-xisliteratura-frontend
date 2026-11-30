@@ -1,0 +1,5 @@
+.status{
+    text-align: center;
+    color: #55575e;
+    padding: var(--space-6);
+}

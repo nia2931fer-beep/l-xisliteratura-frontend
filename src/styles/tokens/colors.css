@@ -1,0 +1,42 @@
+:root{
+
+    --background: #e1d8c4;
+    --surface: #728975;
+    --surface-raised: #eadfc7;
+    --on-surface: #000000;
+    --on-surface-muted:#55575e;
+    --outline: #e1d8c4;
+    --text-distaque: #ffffff;
+
+    --primary: #a5be9f;
+    --primary-pressed: #95b58e;
+    --on-primary: var(--on-surface);
+    --secondary: #728975;
+    --secondary-pressed: #5f7963;
+    --on-secondary: #5a705dff;
+    --accent: #828a72;
+    --on-accent: #000000;
+    --on-accent-clean: #1c1b1b;
+    --success: #637766;
+    --on-success: var(--on-surface);
+    --waening: #828a72;
+    --on-waening: var(--on-surface);
+    --danger: #828a72;
+    --on-danger: var(--on-surface);
+
+    --text-heading: var(--on-surface);
+    --text-body: var(--on-surface);
+    --text-muted: var(--on-surface-muted);
+    --text-inverse: var(--surface-raised);
+    --text-link: var(--primary-pressed);
+    --text-link-hover: var(--primary);
+    --surface-page: var(--background);
+    --surface-card: var(--surface);
+    --surface-sunken: var(--background);
+    --border-subtle: var(--outline);
+    --border-default: var(--outline);
+    --accent-primary: var(--primary);
+    --accent-primary-hover: var(--primary-pressed);
+    --accent-secondary: var(--secondary);
+    --focus-ring: var(--primary);
+}
