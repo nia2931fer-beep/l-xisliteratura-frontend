@@ -4,7 +4,7 @@ import { Check } from 'lucide-react'
 // Moldura em "vidro" reutilizável.
 import { Card } from './Card'
 // Estilos exclusivos desta seção (CSS Module).
-import styles from '../styles/components/LandingBeneFits.module.css'
+import styles from '../styles/components/LandingBenefits.module.css'
 
 // Lista de benefícios como DADOS: para incluir/remover um benefício basta
 // editar este array, sem mexer no JSX abaixo.
