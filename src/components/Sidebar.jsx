@@ -7,7 +7,7 @@ import { Link, NavLink } from 'react-router-dom'
 // Para chamar `logout()` da sessão.
 import { useAuth } from '../context/AuthContext'
 // Estilos exclusivos da Sidebar (CSS Module).
-import styles from '../styles/components/Sidebar.module.css'
+import styles from '../styles/components/SideBar.module.css'
 
 // Array de dados, não 3 blocos de JSX quase idênticos — mesmo raciocínio já
 // usado em `LandingFeatures`. Diferente do Lythra (`useNavigationItems`, que
