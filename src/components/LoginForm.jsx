@@ -115,11 +115,11 @@ function LoginForm() {
         </Button>
       </form>
 
-      <p className={styles.rodape}>
+      <p className={styles.footer}>
         Não tem conta? <Link to="/cadastro">Cadastre-se</Link>
       </p>
 
-      <p className={styles.rodape}>
+      <p className={styles.footer}>
         <Link to="/recuperar-senha">Esqueci minha senha</Link>
       </p>
     </Card>

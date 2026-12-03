@@ -195,7 +195,7 @@ function CadastroForm() {
         </Button>
       </form>
 
-      <p className={styles.rodape}>
+      <p className={styles.footer}>
         Já tem conta? <Link to="/login">Entrar</Link>
       </p>
 

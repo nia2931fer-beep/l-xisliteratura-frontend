@@ -57,7 +57,7 @@
     font-size: var(--text-xs);
 }
 .erroGeral{
-    color: var(--danger);
+    color: var(--on-surface);
     font-size: var(--text-sm);
     margin: 0;
 }
